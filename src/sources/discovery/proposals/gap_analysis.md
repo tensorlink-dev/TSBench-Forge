@@ -1,26 +1,19 @@
 ## Block 1 — Gap Analysis
 
-The current pool of 238 sources is strong on daily and hourly cadences across most domains, and contamination risk is well-managed (174 low, only 6 high). However, several **high-value gaps** remain, concentrated in the scarcest cadence bands:
+**Current pool overview.** The registry is large (6,560 sources) but highly skewed. Web/cloudops dominates with 1,450 entries — but the vast majority are Misskey, Lemmy, and PeerTube instances measuring essentially the same signal (social-media post arrival rates), so effective diversity is far lower than the raw count. Nature (1,247), econ_fin (918), and healthcare (891) are well-populated but lean heavily on a few large hosts (USGS water services, Kraken, FMI, FDA). Energy (808) and transport (680) are moderate. Sales (566) is the thinnest major domain.
 
-**Healthcare is the biggest hole.** It has zero sources at sub-minute, few-minute, half-hour, or irregular cadences — all high-value cells with a target of 3. The existing healthcare sources are almost all daily or weekly (CDC, FDA, RKI, VAERS, etc.), which are useful but don't test models on rapid health-related dynamics. Air quality data is the most viable bridge: several citizen-science and environmental networks publish health-relevant sensor data at high frequency, and these are genuinely unlikely to appear in TSFM pretraining corpora.
+**Cadence distribution.** Hourly (2,003) and few-minute (1,777) dominate. Half-hourly is surprisingly thin at only 113 sources. The critical gap is **irregular/event-driven** at just 16 sources across all domains — far below the target of 3 per high-value cell.
 
-**Irregular/event-driven cadence is under-filled everywhere.** Nature, sales, transport, and web_cloudops all have zero or near-zero irregular sources despite targets of 3. Irregular event streams are the gold standard for contamination resistance (future events can't be memorized) and for discriminating models (they're inherently non-periodic and bursty). The few existing irregular sources (elexon frequency, ripe atlas, abs cpi) are isolated.
+**Contamination profile.** 4,245 sources are low-risk, which is healthy. The 216 high-risk sources are a small fraction. However, many of the most well-known APIs (EIA, ECB, USGS, NOAA, major crypto exchanges) are public and long-established, making them plausible pretraining material. The benchmark's strongest protection comes from live/future feeds and obscure regional sources.
 
-**Web_cloudops × half-hour is empty.** The pool has many status-page sources at hourly or few-minute cadence, but none at half-hour. Statuspage.io-powered services expose a consistent JSON API (`/api/v2/incidents.json`) that can be polled at any cadence, making this an easy, high-confidence fill.
+**Ranked gaps:**
 
-**Transport × irregular and × half-hour are thin.** Most transport sources are sub-minute realtime feeds (TfL, BART, CitiBike). GTFS-RT Service Alert feeds from transit agencies not yet in rotation provide genuinely irregular event streams — service disruptions, elevator outages, weather-related suspensions — that are impossible to memorize and hard to forecast.
+1. **Irregular/event-driven cells (all high-value).** econ_fin/irregular needs +2, nature/irregular needs +2, energy/irregular needs +1, web_cloudops/irregular needs +1. These are the top priority: event streams are scarce, contamination-resistant by construction (future events can't be memorized), and few benchmarks cover them at all.
 
-**Energy × sub-min and × irregular remain thin** despite many proposed sources. Most TSOs publish at 5-minute or coarser; true sub-minute public energy data is rare (mostly grid frequency). I'm not confident enough in specific new endpoints to propose them without verification.
+2. **Half-hourly band thinness.** Only 113 sources — an order of magnitude below other sub-hourly bands. Not flagged as a gap cell but worth noting.
 
-**Sales × irregular and × half-hour are thin.** The pool has many daily sales/download sources but few irregular event streams. New decentralized social platforms (Bluesky, Farcaster) are ideal: they postdate all model cutoffs, so their data is contamination-free by construction.
+3. **Web/cloudops monoculture.** 1,450 sources but dominated by hundreds of near-identical Fediverse instances. Effective diversity is much lower than the count suggests.
 
-**Ranked gaps targeted:**
-1. Healthcare × sub-min/few-min/half-hour/irregular (deficit 3 each)
-2. Web_cloudops × half-hour (deficit 3)
-3. Sales × irregular (deficit 3) and × half-hour (deficit 2)
-4. Nature × irregular (deficit 3)
-5. Transport × irregular (deficit 3)
-
----
+4. **Difficulty holes.** Many nature and energy sources are trivially periodic (diurnal temperature cycles, daily load curves). The irregular event streams I propose below inherently avoid this problem — event arrival times and magnitudes are unpredictable.
 
 ## Block 2 — Candidate Sources
