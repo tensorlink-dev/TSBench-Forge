@@ -1,0 +1,424 @@
+{
+  "schema_version": 1,
+  "round_id": "2026-12-07",
+  "generated_at": "2026-12-07T15:43:19+00:00",
+  "config": {
+    "seed": "tsfm-significance-v1",
+    "motif_len": 304,
+    "n_challenges": 1280,
+    "n_series": 273,
+    "k_draws": 5
+  },
+  "leaderboard": [
+    {
+      "rank": 1,
+      "model": "toto2-2.5b",
+      "crps_rel": 0.5069659862749317,
+      "mase_rel": 0.7463192252923637,
+      "crps": 0.8224098719342587,
+      "mase": 2.468327680503812
+    },
+    {
+      "rank": 2,
+      "model": "paracast-ensemble",
+      "crps_rel": 0.510092163722894,
+      "mase_rel": 0.7463521089029348,
+      "crps": 0.819102668226625,
+      "mase": 2.4730423138090236
+    },
+    {
+      "rank": 3,
+      "model": "toto2-313m",
+      "crps_rel": 0.5178847905567093,
+      "mase_rel": 0.760480684464517,
+      "crps": 0.8263951407637276,
+      "mase": 2.4504656365044637
+    },
+    {
+      "rank": 4,
+      "model": "paracast-router",
+      "crps_rel": 0.5178847905567093,
+      "mase_rel": 0.760480684464517,
+      "crps": 0.8263951407637276,
+      "mase": 2.4504656365044637
+    },
+    {
+      "rank": 5,
+      "model": "timestral-209m",
+      "crps_rel": 0.5183730631721132,
+      "mase_rel": 0.7532174097753569,
+      "crps": 0.8188230014253934,
+      "mase": 2.463222926872783
+    },
+    {
+      "rank": 6,
+      "model": "toto2-22m",
+      "crps_rel": 0.5291910224889427,
+      "mase_rel": 0.7746369420788327,
+      "crps": 0.8326597903035919,
+      "mase": 2.4442606458776996
+    },
+    {
+      "rank": 7,
+      "model": "chronos3-base",
+      "crps_rel": 0.5304050318870575,
+      "mase_rel": 0.7575585479568826,
+      "crps": 0.826805186771956,
+      "mase": 2.4945481004834087
+    },
+    {
+      "rank": 8,
+      "model": "t0-gamma",
+      "crps_rel": 0.5329528227679902,
+      "mase_rel": 0.7735679561147274,
+      "crps": 0.8310033165901579,
+      "mase": 2.4766988456858927
+    },
+    {
+      "rank": 9,
+      "model": "timesfm3",
+      "crps_rel": 0.538835216999642,
+      "mase_rel": 0.7978406081887696,
+      "crps": 0.8373792424643635,
+      "mase": 2.657882189857074
+    },
+    {
+      "rank": 10,
+      "model": "toto2-4m",
+      "crps_rel": 0.5396215355788209,
+      "mase_rel": 0.7915518593358213,
+      "crps": 0.8375777468992528,
+      "mase": 2.4586926666263476
+    },
+    {
+      "rank": 11,
+      "model": "chronos2",
+      "crps_rel": 0.5400788065084439,
+      "mase_rel": 0.7898862709683441,
+      "crps": 0.8296724115540286,
+      "mase": 2.574163314518627
+    },
+    {
+      "rank": 12,
+      "model": "tirex2",
+      "crps_rel": 0.5458794604495372,
+      "mase_rel": 0.7976255227390051,
+      "crps": 0.8430952713778009,
+      "mase": 2.520578320919477
+    },
+    {
+      "rank": 13,
+      "model": "patchtst-fm-r2",
+      "crps_rel": 0.5477976977338991,
+      "mase_rel": 0.8070164225025162,
+      "crps": 0.8280235945556293,
+      "mase": 2.477168976507886
+    },
+    {
+      "rank": 14,
+      "model": "timesfm25",
+      "crps_rel": 0.5548655103322803,
+      "mase_rel": 0.8186561744893025,
+      "crps": 0.8480431692578162,
+      "mase": 2.6263657529603295
+    },
+    {
+      "rank": 15,
+      "model": "flowstate-r1",
+      "crps_rel": 0.5857595979927204,
+      "mase_rel": 0.8726999716014012,
+      "crps": 0.8893873186006989,
+      "mase": 2.7184616302661
+    },
+    {
+      "rank": 16,
+      "model": "strong",
+      "crps_rel": 0.9264881266911942,
+      "mase_rel": 0.8869085254622332,
+      "crps": 1.0867793097863383,
+      "mase": 2.972436419359113
+    },
+    {
+      "rank": 17,
+      "model": "ewma",
+      "crps_rel": 0.9373176493149329,
+      "mase_rel": 0.97038016138631,
+      "crps": 1.0799561804766342,
+      "mase": 3.0221584813638493
+    },
+    {
+      "rank": 18,
+      "model": "ar1",
+      "crps_rel": 0.98255771268461,
+      "mase_rel": 1.2356797186409747,
+      "crps": 1.1012943111518547,
+      "mase": 3.340738438865584
+    },
+    {
+      "rank": 19,
+      "model": "drift",
+      "crps_rel": 0.9873586349513805,
+      "mase_rel": 1.0981210291762622,
+      "crps": 1.1448451325696039,
+      "mase": 3.1283173924939778
+    },
+    {
+      "rank": 20,
+      "model": "seasonal_naive",
+      "crps_rel": 1.0,
+      "mase_rel": 0.9712690678897837,
+      "crps": 1.1258488111896885,
+      "mase": 3.28668943993145
+    },
+    {
+      "rank": 21,
+      "model": "context_parrot",
+      "crps_rel": 1.144867477476039,
+      "mase_rel": 1.4230416261152972,
+      "crps": 1.2382159569914077,
+      "mase": 3.7850184061111114
+    }
+  ],
+  "note": "scored via paracast",
+  "composition": {
+    "domains": {
+      "econ_fin": 147,
+      "energy": 169,
+      "healthcare": 204,
+      "nature": 229,
+      "sales": 138,
+      "transport": 221,
+      "web_cloudops": 172
+    },
+    "domains_per_draw": [
+      {
+        "econ_fin": 34,
+        "energy": 21,
+        "healthcare": 27,
+        "nature": 66,
+        "sales": 15,
+        "transport": 44,
+        "web_cloudops": 49
+      },
+      {
+        "econ_fin": 20,
+        "energy": 31,
+        "healthcare": 58,
+        "nature": 48,
+        "sales": 25,
+        "transport": 39,
+        "web_cloudops": 35
+      },
+      {
+        "econ_fin": 28,
+        "energy": 42,
+        "healthcare": 27,
+        "nature": 56,
+        "sales": 38,
+        "transport": 26,
+        "web_cloudops": 39
+      },
+      {
+        "econ_fin": 42,
+        "energy": 40,
+        "healthcare": 31,
+        "nature": 38,
+        "sales": 22,
+        "transport": 72,
+        "web_cloudops": 11
+      },
+      {
+        "econ_fin": 23,
+        "energy": 35,
+        "healthcare": 61,
+        "nature": 21,
+        "sales": 38,
+        "transport": 40,
+        "web_cloudops": 38
+      }
+    ],
+    "effective_domains": 6.89,
+    "cadences": {
+      "daily": 489,
+      "few-min": 223,
+      "half-hour": 62,
+      "hourly": 255,
+      "monthly": 34,
+      "quarterly": 5,
+      "seconds": 40,
+      "sub-min": 127,
+      "weekly": 45
+    },
+    "n_dgp_classes": 111
+  },
+  "friedman_crps": {
+    "statistic": 8518.878409090903,
+    "df": 20.0,
+    "p_value": 0.0,
+    "models": [
+      "chronos2",
+      "timesfm25",
+      "toto2-313m",
+      "tirex2",
+      "patchtst-fm-r2",
+      "timestral-209m",
+      "t0-gamma",
+      "chronos3-base",
+      "flowstate-r1",
+      "paracast-ensemble",
+      "paracast-router",
+      "strong",
+      "seasonal_naive",
+      "drift",
+      "ewma",
+      "ar1",
+      "context_parrot",
+      "timesfm3",
+      "toto2-2.5b",
+      "toto2-22m",
+      "toto2-4m"
+    ]
+  },
+  "vs_baseline_crps": [
+    {
+      "model": "timestral-209m",
+      "median_diff": -0.23451208617096847,
+      "win_rate": 0.8921875,
+      "wilcoxon_p_holm": 1.3051382497682904e-159,
+      "significant": true
+    },
+    {
+      "model": "chronos3-base",
+      "median_diff": -0.23365858786892316,
+      "win_rate": 0.88125,
+      "wilcoxon_p_holm": 1.7777277356819224e-151,
+      "significant": true
+    },
+    {
+      "model": "paracast-ensemble",
+      "median_diff": -0.23359230920580315,
+      "win_rate": 0.8875,
+      "wilcoxon_p_holm": 9.089716866069008e-160,
+      "significant": true
+    },
+    {
+      "model": "toto2-2.5b",
+      "median_diff": -0.23292318990466795,
+      "win_rate": 0.89296875,
+      "wilcoxon_p_holm": 5.135699444863609e-154,
+      "significant": true
+    },
+    {
+      "model": "toto2-313m",
+      "median_diff": -0.2289887255900434,
+      "win_rate": 0.8796875,
+      "wilcoxon_p_holm": 4.3390404432745245e-150,
+      "significant": true
+    },
+    {
+      "model": "paracast-router",
+      "median_diff": -0.2289887255900434,
+      "win_rate": 0.8796875,
+      "wilcoxon_p_holm": 4.3390404432745245e-150,
+      "significant": true
+    },
+    {
+      "model": "timesfm3",
+      "median_diff": -0.22832682485430408,
+      "win_rate": 0.859375,
+      "wilcoxon_p_holm": 1.4593161095731972e-142,
+      "significant": true
+    },
+    {
+      "model": "t0-gamma",
+      "median_diff": -0.22738431863622566,
+      "win_rate": 0.87109375,
+      "wilcoxon_p_holm": 5.18752284203761e-150,
+      "significant": true
+    },
+    {
+      "model": "chronos2",
+      "median_diff": -0.22683679965301679,
+      "win_rate": 0.875,
+      "wilcoxon_p_holm": 1.6226033556379756e-155,
+      "significant": true
+    },
+    {
+      "model": "patchtst-fm-r2",
+      "median_diff": -0.22624501927728574,
+      "win_rate": 0.87265625,
+      "wilcoxon_p_holm": 3.2165535749208326e-149,
+      "significant": true
+    },
+    {
+      "model": "toto2-22m",
+      "median_diff": -0.2227220049774618,
+      "win_rate": 0.87265625,
+      "wilcoxon_p_holm": 1.7777277356819224e-151,
+      "significant": true
+    },
+    {
+      "model": "timesfm25",
+      "median_diff": -0.2223070670802412,
+      "win_rate": 0.8671875,
+      "wilcoxon_p_holm": 5.406525549906304e-142,
+      "significant": true
+    },
+    {
+      "model": "tirex2",
+      "median_diff": -0.22213454685704465,
+      "win_rate": 0.8640625,
+      "wilcoxon_p_holm": 1.5196332124219216e-145,
+      "significant": true
+    },
+    {
+      "model": "toto2-4m",
+      "median_diff": -0.21853954197990375,
+      "win_rate": 0.871875,
+      "wilcoxon_p_holm": 5.582419018740659e-150,
+      "significant": true
+    },
+    {
+      "model": "flowstate-r1",
+      "median_diff": -0.20970660545678715,
+      "win_rate": 0.846875,
+      "wilcoxon_p_holm": 8.375974923532483e-123,
+      "significant": true
+    },
+    {
+      "model": "ar1",
+      "median_diff": -0.017536890345793282,
+      "win_rate": 0.58125,
+      "wilcoxon_p_holm": 1.2808834220587851e-10,
+      "significant": true
+    },
+    {
+      "model": "ewma",
+      "median_diff": -0.01685366803893929,
+      "win_rate": 0.66796875,
+      "wilcoxon_p_holm": 1.4210539908450544e-40,
+      "significant": true
+    },
+    {
+      "model": "strong",
+      "median_diff": -0.0020361404519363413,
+      "win_rate": 0.5453125,
+      "wilcoxon_p_holm": 5.1520735065646897e-23,
+      "significant": true
+    },
+    {
+      "model": "drift",
+      "median_diff": 0.0004890158933646416,
+      "win_rate": 0.4234375,
+      "wilcoxon_p_holm": 1.0,
+      "significant": false
+    },
+    {
+      "model": "context_parrot",
+      "median_diff": 0.05944084679213196,
+      "win_rate": 0.33203125,
+      "wilcoxon_p_holm": 1.0,
+      "significant": false
+    }
+  ]
+}
