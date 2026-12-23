@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T22:37:01+00:00",
+  "updated_at": "2026-12-23T11:58:42+00:00",
   "rounds": [
     {
       "round_id": "2026-07-09",
@@ -2067,6 +2067,26 @@
         "paracast-ensemble",
         "timestral-209m",
         "toto2-2.5b"
+      ],
+      "has_metrics": true,
+      "config": {
+        "seed": "tsfm-significance-v1",
+        "n_challenges": 1280,
+        "n_series": 295,
+        "k_draws": 5
+      },
+      "effective_domains": 6.84,
+      "note": "scored via paracast"
+    },
+    {
+      "round_id": "2026-12-23",
+      "generated_at": "2026-12-23T11:58:42+00:00",
+      "n_models": 21,
+      "n_tsfms": 15,
+      "top": [
+        "timestral-209m",
+        "paracast-ensemble",
+        "chronos3-base"
       ],
       "has_metrics": true,
       "config": {
